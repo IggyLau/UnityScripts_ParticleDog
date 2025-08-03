@@ -1,0 +1,177 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a43c5df5112844a2a414474baf0c2ad, type: 3}
+  m_Name: ActionDatabase
+  m_EditorClassIdentifier: 
+  actions:
+  - actionName: Bark
+    requiredState: 1
+    executionType: 0
+    duration: 2
+    animationName: Bark
+    rotationAmount: 0
+    movementDirection: {x: 0, y: 0, z: 0}
+    movementDistance: 0
+    resetToCenter: 0
+  - actionName: Jump
+    requiredState: 1
+    executionType: 0
+    duration: 1.5
+    animationName: Jump
+    rotationAmount: 0
+    movementDirection: {x: 0, y: 0, z: 0}
+    movementDistance: 0
+    resetToCenter: 0
+  - actionName: Sit
+    requiredState: 0
+    executionType: 0
+    duration: 1
+    animationName: Sit
+    rotationAmount: 0
+    movementDirection: {x: 0, y: 0, z: 0}
+    movementDistance: 0
+    resetToCenter: 1
+  - actionName: Roll
+    requiredState: 2
+    executionType: 0
+    duration: 3
+    animationName: Roll
+    rotationAmount: 0
+    movementDirection: {x: 0, y: 0, z: 0}
+    movementDistance: 0
+    resetToCenter: 1
+  - actionName: PlayDead
+    requiredState: 2
+    executionType: 0
+    duration: 2
+    animationName: PlayDead
+    rotationAmount: 0
+    movementDirection: {x: 0, y: 0, z: 0}
+    movementDistance: 0
+    resetToCenter: 1
+  - actionName: TurnLeft
+    requiredState: 1
+    executionType: 1
+    duration: 1
+    animationName: 
+    rotationAmount: -90
+    movementDirection: {x: 0, y: 0, z: 0}
+    movementDistance: 0
+    resetToCenter: 0
+  - actionName: TurnRight
+    requiredState: 1
+    executionType: 1
+    duration: 1
+    animationName: 
+    rotationAmount: 90
+    movementDirection: {x: 0, y: 0, z: 0}
+    movementDistance: 0
+    resetToCenter: 0
+  - actionName: Left
+    requiredState: 1
+    executionType: 1
+    duration: 1
+    animationName: 
+    rotationAmount: -90
+    movementDirection: {x: 0, y: 0, z: 0}
+    movementDistance: 0
+    resetToCenter: 0
+  - actionName: Right
+    requiredState: 1
+    executionType: 1
+    duration: 1
+    animationName: 
+    rotationAmount: 90
+    movementDirection: {x: 0, y: 0, z: 0}
+    movementDistance: 0
+    resetToCenter: 0
+  - actionName: TurnLeftAndWalk
+    requiredState: 3
+    executionType: 2
+    duration: 0
+    animationName: 
+    rotationAmount: 0
+    movementDirection: {x: 0, y: 0, z: 0}
+    movementDistance: 0
+    resetToCenter: 0
+  - actionName: TurnRightAndWalk
+    requiredState: 3
+    executionType: 2
+    duration: 0
+    animationName: 
+    rotationAmount: 0
+    movementDirection: {x: 0, y: 0, z: 0}
+    movementDistance: 0
+    resetToCenter: 0
+  - actionName: Walk
+    requiredState: 1
+    executionType: 2
+    duration: 0
+    animationName: 
+    rotationAmount: 0
+    movementDirection: {x: 0, y: 0, z: 0}
+    movementDistance: 0
+    resetToCenter: 0
+  - actionName: Stand
+    requiredState: 1
+    executionType: 2
+    duration: 0
+    animationName: 
+    rotationAmount: 0
+    movementDirection: {x: 0, y: 0, z: 0}
+    movementDistance: 0
+    resetToCenter: 0
+  - actionName: PawUp
+    requiredState: 1
+    executionType: 0
+    duration: 2
+    animationName: PawUp
+    rotationAmount: 0
+    movementDirection: {x: 0, y: 0, z: 0}
+    movementDistance: 0
+    resetToCenter: 0
+  - actionName: Down
+    requiredState: 2
+    executionType: 0
+    duration: 1
+    animationName: Lie
+    rotationAmount: 0
+    movementDirection: {x: 0, y: 0, z: 0}
+    movementDistance: 0
+    resetToCenter: 1
+  - actionName: Up
+    requiredState: 1
+    executionType: 0
+    duration: 1
+    animationName: Stand
+    rotationAmount: 0
+    movementDirection: {x: 0, y: 0, z: 0}
+    movementDistance: 0
+    resetToCenter: 0
+  - actionName: Bow
+    requiredState: 1
+    executionType: 0
+    duration: 2
+    animationName: Bow
+    rotationAmount: 0
+    movementDirection: {x: 0, y: 0, z: 0}
+    movementDistance: 0
+    resetToCenter: 1
+  - actionName: Stop
+    requiredState: 0
+    executionType: 0
+    duration: 1
+    animationName: Sit
+    rotationAmount: 0
+    movementDirection: {x: 0, y: 0, z: 0}
+    movementDistance: 0
+    resetToCenter: 1
